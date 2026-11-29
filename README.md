@@ -1,0 +1,1 @@
+# base_school_aq_place
